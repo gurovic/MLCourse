@@ -92,6 +92,8 @@ labels = model.fit_predict(X_scaled)
 
 ## **Практика**
 
+Практические задания и рекомендации по датасетам: [отдельный блокнот](200_clustering_tasks.ipynb).
+
 1. Возьмите признаки из `load_iris()` и примените StandardScaler.
 2. Для K-means сравните inertia и силуэт при `k` от 2 до 7.
 3. Постройте дендрограмму для нескольких способов linkage и сравните с `AgglomerativeClustering`.

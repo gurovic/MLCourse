@@ -83,7 +83,7 @@
 <summary><b>Второе полугодие</b></summary>
 
 * **Пара 1. Подготовка к региону. Линейная алгебра.**
-* **Пара 2. Кластеризация (kmeans, кратко о dbscan)**
+* **Пара 2. [Кластеризация: k-means, иерархические методы и DBSCAN](200_clustering.md)**
 * **Пара 3. Подготовка к региону: Метод Монте-Карло. Оптимизация (частные производные).**
 
 Deep Learning
@@ -165,6 +165,9 @@ Deep Learning
   * [Объяснение без математики](140_naive_bayes_child.md)
   * Практика: классификация текстов (SMS Spam Collection)
   * Практика: [Breast Cancer Wisconsin](https://scikit-learn.org/stable/modules/generated/sklearn.datasets.load_breast_cancer.html) (scikit-learn).  
+
+**Блок 2.5: Обучение без учителя**
+* 🟡 [Кластеризация: k-means, иерархические методы и DBSCAN](200_clustering.md)
 
 **Блок 3: Валидация и оценка моделей** 
 * 🟡 [Метрики качества](130_metrics.ipynb): F1, ROC-AUC, матрица качества, log_loss
@@ -360,11 +363,9 @@ Deep Learning
 - ◯ AutoML: H2O, TPOT. Практика: Сравнение с ручными моделями.  
 - ◯ Кастомные метрики: QWK, MAP@K. Практика: [PetFinder.my Adoption Prediction](https://www.kaggle.com/c/petfinder-adoption-prediction) (Kaggle).  
 - ◯ Uplift-модели: CatBoost (S-Learner). Практика: [Marketing Campaign Effectiveness](https://www.kaggle.com/miroslavsabo/young-people-survey) (Kaggle).  
-- ◯ Кластеризация: Метрики ARI/AMI. Практика: [Customer Segmentation](https://www.kaggle.com/vjchoudhary7/customer-segmentation-tutorial-in-python) (Kaggle).  
-- ◯ Иерархическая кластеризация + практика: биологические данные (гены)
+- ◯ Продвинутая кластеризация: метрики ARI/AMI, практика [Customer Segmentation](https://www.kaggle.com/vjchoudhary7/customer-segmentation-tutorial-in-python) (Kaggle) и обнаружение аномалий в транзакциях; базовые методы — в [разделе о кластеризации](200_clustering.md).
 - ◯ Мультимодальность: Объединение таблиц, текста, изображений. Практика: [H&M Personalized Fashion Recommendations](https://www.kaggle.com/c/h-and-m-personalized-fashion-recommendations) (Kaggle).
 - ◯ PCA/t-SNE + практика: визуализация многомерных данных (например, MNIST)
-- ◯ DBSCAN + практика: обнаружение аномалий в транзакциях.
   
 **Дополнительные темы**
 * 🔴 [Оптимизация памяти](040_memory.md): Сжатие типов данных.
